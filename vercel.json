@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "app": {
+      "root": ".",
+      "framework": "vite"
+    },
+    "huggingface": {
+      "root": "deployment/huggingface",
+      "framework": "fastapi"
+    },
+    "examproactor": {
+      "root": "Exam Proactor",
+      "framework": "django"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "app"
+      }
+    }
+  ]
+}
