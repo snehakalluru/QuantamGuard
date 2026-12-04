@@ -150,7 +150,7 @@ Ensure you have **Node.js (v18+)**, **Python (v3.10+)**, and **Git** installed o
 ---
 
 <div align="center">
-  Designed and Engineered with ❤️ by the QuantumGuard Team.
+  Designed and Engineered with dedication by the Sneha.
 </div>
 
 # Personalized-Learning-Path-Agent
